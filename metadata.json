@@ -1,0 +1,6 @@
+{
+  "name": "天气融合预报",
+  "description": "一款融合各地权威气象台数据与大模型智能解析的创新天气预报应用，提供多源数据对比、AI深度预判与精细化出行生活指南。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
